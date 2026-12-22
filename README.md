@@ -1,10 +1,10 @@
-# Cerveau partagé
+# Shared Brain
 
 A Markdown workspace that lets ChatGPT and Claude resume a project from a shared record of what has been decided, checked and left open. I built it because restarting a project in a new chat meant repeating context and sometimes losing the reason behind a decision.
 
 This repository contains the working conventions and one fictional example. My real notes stay private. I set the goals and rules, ran the tests on my own devices, and wrote the files with help from both assistants.
 
-> **En français.** Cerveau partagé est un dossier de notes que ChatGPT et Claude lisent et complètent tous les deux.
+> **En français.** Shared Brain est un dossier de notes que ChatGPT et Claude lisent et complètent tous les deux.
 > - **Projets** : une fiche par projet, avec les décisions, leurs raisons et la prochaine action.
 > - **Profil** : les préférences durables, à ne donner qu'une fois.
 > - **Téléphone** : les informations importantes passent par une boîte Airtable, puis sont rangées dans le dossier.

@@ -1,4 +1,4 @@
-# Cerveau partagé
+# Shared Brain
 
 Pick up the [[projects/onboarding/Handoff|Onboarding handoff]], review the [[Profile|example profile]] or open the [[AGENTS|assistant instructions]].
 

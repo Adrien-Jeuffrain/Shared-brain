@@ -1,4 +1,4 @@
-# Install and use Cerveau partagé
+# Install and use Shared Brain
 
 Start with Part 1. It works on its own on a computer. Part 2 adds the phone.
 
