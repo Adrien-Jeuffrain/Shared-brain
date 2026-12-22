@@ -17,9 +17,10 @@ I built it because restarting a project in a new chat meant repeating context an
 > - **Elles apprennent à vous connaître.** Une préférence donnée une seule fois, même sur téléphone, peut servir aux deux.
 > - **Vous vous répétez moins.** Il y a moins de contexte à redonner à chaque nouveau chat, ce qui devrait aussi économiser des tokens. Je n'ai pas encore mesuré combien.
 > - **Vous organisez la mémoire.** Par projet ou par thème, dans de simples fichiers que vous pouvez lire, corriger et déplacer.
+> - **Vous l'adaptez librement.** Cinq étapes pour l'installer, puis vous ajoutez les options, les projets et les thèmes que vous voulez.
 > - **Vous pouvez tout vérifier.** Chaque note est datée, sourcée et relue après son écriture.
 
-**To install it, follow the [guide](GUIDE.md).** The shared folder works on its own. The phone inbox is optional.
+**To install it, follow the five steps of the [guide](GUIDE.md).** The shared folder works on its own. Projects, the phone inbox and the 3D view are options you add when you want them, and you can extend it with your own folders, themes and rules.
 
 ![Illustrated preview of the sample vault graph](assets/vault-preview.png)
 
