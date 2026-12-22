@@ -13,8 +13,8 @@ I built it because restarting a project in a new chat meant repeating context an
 
 > **En français : un seul cerveau pour deux IA.** Shared Brain donne à Claude et à ChatGPT la même mémoire, sur ordinateur et sur téléphone. Ce que l'une note, l'autre le retrouve : vos décisions, vos réflexions, l'avancée de vos projets. Au fil des notes, les deux vous connaissent de mieux en mieux.
 > - **Elles reprennent le travail l'une de l'autre.** Commencez un projet avec Claude, continuez avec ChatGPT : les décisions, leurs raisons et la prochaine action sont déjà là.
-> - **Elles travaillent en équipe, et vous gardez la main.** Claude propose, vous validez, ChatGPT exécute. À l'usage, mon quota Claude s'épuisait plus vite : cette répartition le réserve à la réflexion.
-> - **Elles apprennent à vous connaître.** Une préférence donnée une seule fois, même au téléphone, peut servir aux deux.
+> - **Elles travaillent en équipe, et vous gardez la main.** Claude propose, vous validez, ChatGPT exécute. À l'usage, mon quota Claude s'épuisait plus vite : avec cette répartition, je garde Claude pour la réflexion.
+> - **Elles apprennent à vous connaître.** Une préférence donnée une seule fois, même sur téléphone, peut servir aux deux.
 > - **Vous vous répétez moins.** Il y a moins de contexte à redonner à chaque nouveau chat, ce qui devrait aussi économiser des tokens. Je n'ai pas encore mesuré combien.
 > - **Vous organisez la mémoire.** Par projet ou par thème, dans de simples fichiers que vous pouvez lire, corriger et déplacer.
 > - **Vous pouvez tout vérifier.** Chaque note est datée, sourcée et relue après son écriture.
