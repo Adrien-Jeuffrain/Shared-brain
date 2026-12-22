@@ -1,14 +1,21 @@
 # Shared Brain
 
-A Markdown workspace that lets ChatGPT and Claude resume a project from a shared record of what has been decided, checked and left open. I built it because restarting a project in a new chat meant repeating context and sometimes losing the reason behind a decision.
+**One brain for two AIs.** Shared Brain gives Claude and ChatGPT the same long-term memory, on the computer and on the phone. What one writes down, the other can find: decisions, reasoning, progress and next steps. As the notes build up, both know you better.
 
-This repository contains the working conventions and one fictional example. My real notes stay private. I set the goals and rules, ran the tests on my own devices, and wrote the files with help from both assistants.
+- **They pick up each other's work.** Start a project with Claude and continue with ChatGPT. The decisions, the reasons behind them and the next action are already there.
+- **They get to know you.** Mention a preference once, even on the phone, and both can use it.
+- **You repeat yourself less.** There is less context to give again in each new chat, which should also save tokens. I have not measured how many.
+- **You organize the memory.** Sort it by project or by theme, in plain files you can read, correct and move.
+- **You can check every note.** Each one is dated, sourced and read back after it is written.
 
-> **En français.** Shared Brain est un dossier de notes que ChatGPT et Claude lisent et complètent tous les deux.
-> - **Projets** : une fiche par projet, avec les décisions, leurs raisons et la prochaine action.
-> - **Profil** : les préférences durables, à ne donner qu'une fois.
-> - **Téléphone** : les informations importantes passent par une boîte Airtable, puis sont rangées dans le dossier.
-> - **Contrôle** : chaque note est datée, sourcée et relue avant d'être marquée comme traitée.
+I built it because restarting a project in a new chat meant repeating context and sometimes losing the reason behind a decision. This repository contains the working conventions and one fictional example. My real notes stay private. I set the goals and rules, ran the tests on my own devices, and wrote the files with help from both assistants.
+
+> **En français : un seul cerveau pour deux IA.** Shared Brain donne à Claude et à ChatGPT la même mémoire, sur ordinateur et sur téléphone. Ce que l'une note, l'autre le retrouve : vos décisions, vos réflexions, l'avancée de vos projets. Au fil des notes, les deux vous connaissent de mieux en mieux.
+> - **Elles reprennent le travail l'une de l'autre.** Commencez un projet avec Claude, continuez avec ChatGPT : les décisions, leurs raisons et la prochaine action sont déjà là.
+> - **Elles apprennent à vous connaître.** Une préférence donnée une seule fois, même au téléphone, peut servir aux deux.
+> - **Vous vous répétez moins.** Il y a moins de contexte à redonner à chaque nouveau chat, ce qui devrait aussi économiser des tokens. Je n'ai pas encore mesuré combien.
+> - **Vous organisez la mémoire.** Par projet ou par thème, dans de simples fichiers que vous pouvez lire, corriger et déplacer.
+> - **Vous pouvez tout vérifier.** Chaque note est datée, sourcée et relue après son écriture.
 
 **To install it, follow the [guide](GUIDE.md).** The shared folder works on its own. The phone inbox is optional.
 
