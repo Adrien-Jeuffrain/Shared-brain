@@ -60,7 +60,7 @@ The daily run of the local task is scheduled, but I have not confirmed an unatte
 ## Open the vault in Obsidian (optional)
 
 1. In Obsidian Desktop, choose **Open folder as vault** and select your copy of the **vault** folder. Open **Start here** to see the entry points.
-2. Optional: in **Settings → Community plugins**, install and enable [New 3D Graph](https://community.obsidian.md/plugins/new-3d-graph) and [Orrery](https://community.obsidian.md/plugins/orrery) for 3D views. The repository includes their IDs and the graph settings, with colour groups for these sample notes.
+2. Optional: in **Settings → Community plugins**, install and enable [New 3D Graph](https://community.obsidian.md/plugins/new-3d-graph) and [Orrery](https://community.obsidian.md/plugins/orrery) for 3D views. The repository includes their IDs and the graph settings, with color groups for these sample notes.
 3. Press **Cmd/Ctrl+P** and run **Open 3D Graph** to explore the network, or **Open orrery** for the rotating galaxy view. Orrery also renders in **Start here** in Reading view. Open an individual node to read that note.
 
 The built-in Graph view works with the same notes and links.
