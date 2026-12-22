@@ -18,16 +18,18 @@ This repository contains the working conventions and one fictional example. My r
 
 ## How it works
 
-| File | What goes there |
+Copy [vault](vault) to your computer: it is the shared folder. [setup](setup) holds the texts to paste into Claude and ChatGPT, and the Airtable sample.
+
+| File in vault | What goes there |
 | --- | --- |
-| [AGENTS.md](AGENTS.md) | Instructions for reading context and recording progress |
-| [Profile.md](Profile.md) | Stable preferences that are relevant across projects |
-| [To sort.md](To%20sort.md) | Notes that do not fit an existing file yet |
-| [projects/onboarding/Handoff.md](projects/onboarding/Handoff.md) | A dated record of decisions, verification and next steps for one project |
+| [AGENTS.md](vault/AGENTS.md) | Instructions for reading context and recording progress |
+| [Profile.md](vault/Profile.md) | Stable preferences that are relevant across projects |
+| [To sort.md](vault/To%20sort.md) | Notes that do not fit an existing file yet |
+| [projects/onboarding/Handoff.md](vault/projects/onboarding/Handoff.md) | A dated record of decisions, verification and next steps for one project |
 
 When an assistant has access to the folder, it reads the project handoff before working and records new decisions and blockers after meaningful progress. When the work lives in another tool, the handoff points to that tool and keeps the reason for the decision in Markdown.
 
-For chats with no access to the local folder, I use an Airtable inbox for short notes. A local task on my Mac routes each note to the appropriate project, checks that the note was written, then marks the inbox entry as processed. The [guide](GUIDE.md) includes the inbox structure and the [texts to paste](prompts).
+For chats with no access to the local folder, I use an Airtable inbox for short notes. A local task on my Mac routes each note to the appropriate project, checks that the note was written, then marks the inbox entry as processed. The [guide](GUIDE.md) includes the inbox structure and the [texts to paste](setup).
 
 ```text
 Phone chat (ChatGPT or Claude) -> Airtable inbox -> local task on the Mac -> Markdown files -> read by both assistants
@@ -47,7 +49,7 @@ The daily run of the local task is scheduled, but I have not confirmed an unatte
 
 ## Open the vault in Obsidian (optional)
 
-1. In Obsidian Desktop, choose **Open folder as vault** and select this repository folder. Open **Start here** to see the entry points.
+1. In Obsidian Desktop, choose **Open folder as vault** and select your copy of the **vault** folder. Open **Start here** to see the entry points.
 2. Optional: in **Settings → Community plugins**, install and enable [New 3D Graph](https://community.obsidian.md/plugins/new-3d-graph) and [Orrery](https://community.obsidian.md/plugins/orrery) for 3D views. The repository includes their IDs and the graph settings, with colour groups for these sample notes.
 3. Press **Cmd/Ctrl+P** and run **Open 3D Graph** to explore the network, or **Open orrery** for the rotating galaxy view. Orrery also renders in **Start here** in Reading view. Open an individual node to read that note.
 

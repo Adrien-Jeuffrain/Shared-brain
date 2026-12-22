@@ -8,8 +8,8 @@ Start with Part 1. It works on its own on a computer. Part 2 adds the phone.
 
 ## Part 1. The shared folder
 
-1. Download this repository (**Code**, then **Download ZIP**) and put the folder where you keep your documents.
-2. Give each assistant access to that folder.
+1. Download this repository (**Code**, then **Download ZIP**) and unzip it. Copy the **vault** folder to where you keep your documents. You can rename it.
+2. Give each assistant access to that copy.
 3. Paste this into a new chat: `Read AGENTS.md, then resume the onboarding project. What is the next action?` It should answer that the measurement period is still open, 14 or 30 days.
 4. Reply: `The team chose a 30-day period. Record it.` Open projects/onboarding/Handoff.md and check that the decision is there with a date.
 5. Open a new chat, with the other assistant if you can, and ask what the team decided. It should answer 30 days.
@@ -25,7 +25,7 @@ A phone chat usually cannot reach a folder on your computer. It leaves a short n
 
 ### 1. Create the inbox
 
-Create an Airtable base named **Inbox** and import [inbox/notes.csv](inbox/notes.csv) with **+ Add or import**, then **CSV file**. Rename the table **Notes**. Airtable imports every column as long text, so double-click the names of **Source** and **Processed** to change their types:
+Create an Airtable base named **Inbox** and import [setup/notes.csv](setup/notes.csv) with **+ Add or import**, then **CSV file**. Rename the table **Notes**. Airtable imports every column as long text, so double-click the names of **Source** and **Processed** to change their types:
 
 | Field | Type | Filled in by |
 | --- | --- | --- |
@@ -47,8 +47,8 @@ Replace BASE_ID and TABLE_ID in each text first.
 
 | Text | Where to paste it |
 | --- | --- |
-| [prompts/claude-instructions.md](prompts/claude-instructions.md) | Claude settings, personal instructions |
-| [prompts/chatgpt-instructions.md](prompts/chatgpt-instructions.md) | ChatGPT personalization, custom instructions |
+| [setup/claude-instructions.md](setup/claude-instructions.md) | Claude settings, personal instructions |
+| [setup/chatgpt-instructions.md](setup/chatgpt-instructions.md) | ChatGPT personalization, custom instructions |
 
 In ChatGPT, a project with its own instructions may not use the general ones. Paste the text there too if notes do not arrive.
 
@@ -57,8 +57,8 @@ In ChatGPT, a project with its own instructions may not use the general ones. Pa
 In the Claude desktop app:
 
 1. Open the **Code** tab, then **Scheduled** and **New task**. Choose **Set up manually** or **Local** if a menu opens.
-2. Name it `file-inbox` and paste [prompts/filing-task.md](prompts/filing-task.md), with your two identifiers.
-3. In **Advanced settings**, turn on **Only on this computer** and choose the shared folder.
+2. Name it `file-inbox` and paste [setup/filing-task.md](setup/filing-task.md), with your two identifiers.
+3. In **Advanced settings**, turn on **Only on this computer** and choose your copy of the vault folder.
 4. Choose **Daily**, a time when the computer is usually on, and the permission mode **Accept edits**.
 5. Click **Create**, then **Run now**. Choose "always allow" when it asks for permission.
 
@@ -94,7 +94,7 @@ Never store passwords or keys in the folder or the inbox. Both assistants can re
 
 **From this guide, on 22 December 2026, by Claude**
 - The inbox import and the Processed checkbox, on screen in a new, empty Airtable base.
-- Part 1, steps 3 and 4, and the filing task, followed on a copy of this folder. The decision and both sample notes were written to the right files, read back and marked as processed.
+- Part 1, steps 3 and 4, and the filing task, followed on a copy of this folder. The decision and both sample notes were written to the right files, read back and marked as processed. The files were later sorted into vault and setup: the links, paths and file contents were checked again, not the whole circuit.
 
 **Not tested**
 - The English texts pasted into the phone apps.
