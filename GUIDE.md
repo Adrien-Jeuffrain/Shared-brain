@@ -50,6 +50,8 @@ Replace BASE_ID and TABLE_ID in each text first.
 | [setup/claude-instructions.md](setup/claude-instructions.md) | Claude settings, personal instructions |
 | [setup/chatgpt-instructions.md](setup/chatgpt-instructions.md) | ChatGPT personalization, custom instructions |
 
+These English texts have not been tested on a phone. [setup/consignes-en-francais.md](setup/consignes-en-francais.md) holds the French texts I use, including the daily task, with field and file names changed to match this repository.
+
 In ChatGPT, a project with its own instructions may not use the general ones. Paste the text there too if notes do not arrive.
 
 ### 4. Create the daily task
@@ -90,14 +92,14 @@ Never store passwords or keys in the folder or the inbox. Both assistants can re
 ## What was tested
 
 **In real use, December 2026, on my Mac and phone**
-- Saving from Claude and ChatGPT on the phone, filing by the local task started by hand, and finding the information again with the other assistant. The texts I use are in French. The ones here are English versions with the identifiers removed.
+- Saving from Claude and ChatGPT on the phone, filing by the local task started by hand, and finding the information again with the other assistant. The texts I use are in French. This repository includes them without my identifiers and with its own field and file names, plus English versions.
 
 **From this guide, on 22 December 2026, by Claude**
 - The inbox import and the Processed checkbox, on screen in a new, empty Airtable base.
 - Part 1, steps 3 and 4, and the filing task, followed on a copy of this folder. The decision and both sample notes were written to the right files, read back and marked as processed. The files were later sorted into vault and setup: the links, paths and file contents were checked again, not the whole circuit.
 
 **Not tested**
-- The English texts pasted into the phone apps.
+- The English texts pasted into the phone apps, and the French ones with this repository's field and file names.
 - The setup screens of the daily task with this exact text, and an unattended daily run.
 - Part 1 with two different assistants on this sample folder.
 - Windows, Android and other plans.
