@@ -3,7 +3,7 @@
 **One brain for two AIs.** Shared Brain gives Claude and ChatGPT the same long-term memory, on the computer and on the phone. What one writes down, the other can find: decisions, reasoning, progress and next steps. As the notes build up, both know you better.
 
 - **They pick up each other's work.** Start a project with Claude and continue with ChatGPT. The decisions, the reasons behind them and the next action are already there.
-- **They work as a team.** Claude suggests, I approve, ChatGPT carries it out. In my own use, my Claude allowance runs out faster, so this split makes it last longer.
+- **They work as a team, and you stay in charge.** Claude suggests, you approve, ChatGPT carries it out. In my own use, my Claude allowance ran out faster, so this split saves it for thinking.
 - **They get to know you.** Mention a preference once, even on the phone, and both can use it.
 - **You repeat yourself less.** There is less context to give again in each new chat, which should also save tokens. I have not measured how many.
 - **You organize the memory.** Sort it by project or by theme, in plain files you can read, correct and move.
@@ -13,7 +13,7 @@ I built it because restarting a project in a new chat meant repeating context an
 
 > **En français : un seul cerveau pour deux IA.** Shared Brain donne à Claude et à ChatGPT la même mémoire, sur ordinateur et sur téléphone. Ce que l'une note, l'autre le retrouve : vos décisions, vos réflexions, l'avancée de vos projets. Au fil des notes, les deux vous connaissent de mieux en mieux.
 > - **Elles reprennent le travail l'une de l'autre.** Commencez un projet avec Claude, continuez avec ChatGPT : les décisions, leurs raisons et la prochaine action sont déjà là.
-> - **Elles travaillent en équipe.** Claude propose, je valide, ChatGPT exécute. À l'usage, mes tokens Claude partent plus vite : cette répartition me permet de les faire durer.
+> - **Elles travaillent en équipe, et vous gardez la main.** Claude propose, vous validez, ChatGPT exécute. À l'usage, mon quota Claude s'épuisait plus vite : cette répartition le réserve à la réflexion.
 > - **Elles apprennent à vous connaître.** Une préférence donnée une seule fois, même au téléphone, peut servir aux deux.
 > - **Vous vous répétez moins.** Il y a moins de contexte à redonner à chaque nouveau chat, ce qui devrait aussi économiser des tokens. Je n'ai pas encore mesuré combien.
 > - **Vous organisez la mémoire.** Par projet ou par thème, dans de simples fichiers que vous pouvez lire, corriger et déplacer.
