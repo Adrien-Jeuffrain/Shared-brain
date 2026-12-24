@@ -51,11 +51,11 @@ Phone chat (ChatGPT or Claude) -> Airtable inbox -> local task on the Mac -> Mar
 | --- | --- |
 | A word saved by one assistant is found by the other in a new chat, on the Mac | Worked in both directions |
 | A preference mentioned in a phone chat reaches the inbox without asking to save it | Worked with Claude. With ChatGPT, two attempts failed before it worked with a reasoning model and a firmer instruction |
-| The local task files the waiting notes | Worked when started by hand: 5 notes filed and checked |
+| The local task files the waiting notes | Worked when started by hand: 5 notes filed and checked. One scheduled run, on 23 December, also worked with no action from me: 3 notes marked as filed in Airtable |
 | Each assistant finds, on the phone, what I told the other | Worked in both directions |
 | Filing from a cloud task | Dropped: it lost access to the Mac. The local task replaced it |
 
-The daily run of the local task is scheduled, but I have not confirmed an unattended run yet. Access to the folder also depends on the Mac being on and the app being open.
+The local task runs every day. So far I have confirmed one unattended run, from the inbox only: I did not reopen the file on the Mac to check those 3 notes. Access to the folder also depends on the Mac being on and the app being open.
 
 ## Open the vault in Obsidian (optional)
 

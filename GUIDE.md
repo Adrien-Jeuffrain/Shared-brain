@@ -104,6 +104,7 @@ Never store passwords or keys in the folder or the inbox. Both assistants can re
 
 **In real use, December 2026, on my Mac and phone**
 - Saving from Claude and ChatGPT on the phone, filing by the local task started by hand, and finding the information again with the other assistant. The texts I use are in French. This repository includes them without my identifiers and with its own field and file names, plus English versions.
+- One scheduled run of the local task, on 23 December 2026, with no action from me. It marked 3 notes as filed in Airtable. The file on the Mac was not reopened to check them.
 
 **From this guide, on 22 December 2026, by Claude**
 - The inbox import and the Processed checkbox, on screen in a new, empty Airtable base.
@@ -113,7 +114,7 @@ Never store passwords or keys in the folder or the inbox. Both assistants can re
 - The installation with Claude and ChatGPT side by side on this sample folder. Claude did both sides on a copy: it wrote the preference, then found it by reading only the files.
 - The inbox with Source left as long text. The earlier test used a select.
 - The English texts pasted into the phone apps, and the French ones with this repository's field and file names.
-- The setup screens of the daily task with this exact text, and an unattended daily run.
+- The setup screens of the daily task with this exact text, and an unattended daily run with it. The run above used my own French text.
 - Windows, Android and other plans.
 
 </details>
